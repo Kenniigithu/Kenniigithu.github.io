@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Concept preview for Express Sewer (not the official website)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#0E2A47;--brand2:#1B4F7A;--accent:#F5A300;--ink:#0f172a;--muted:#5b6478;
+--bg:#f6f7fb;--card:#fff;--line:#e5e8ef;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);
+-webkit-font-smoothing:antialiased;line-height:1.55}
+a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 14px;position:relative;z-index:30}
+.demo b{color:var(--accent)}.demo a{color:#fff}.demo .short{display:none}
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:18px;height:66px}
+.logo{font-weight:900;font-size:20px;letter-spacing:-.02em;text-decoration:none;color:var(--brand);display:flex;align-items:center;gap:9px}
+.logo .mk{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand2));display:grid;place-items:center;color:#fff}
+.logo .mk svg{width:19px;height:19px}
+.links{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:14px;color:var(--muted)}
+.links a{text-decoration:none}.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;border-radius:999px;padding:13px 22px;text-decoration:none;
+font-size:15px;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px)}.btn svg{width:18px;height:18px}
+.btn-call{background:var(--accent);color:#fff;box-shadow:0 8px 22px -8px var(--accent)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.hero{background:radial-gradient(1200px 500px at 80% -10%,var(--brand2),transparent 60%),linear-gradient(160deg,var(--brand),#070b14);
+color:#fff;padding:72px 0 84px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+background:rgba(255,255,255,.08);padding:7px 12px;border-radius:999px;margin:0 0 18px}
+h1{font-size:clamp(34px,5.2vw,58px);line-height:1.04;letter-spacing:-.035em;margin:0 0 18px;font-weight:900}
+.lead{font-size:18px;color:rgba(255,255,255,.82);max-width:600px;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{list-style:none;padding:0;margin:30px 0 0;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px;color:rgba(255,255,255,.85)}
+.trust li{display:flex;align-items:center;gap:8px}.ti{width:17px;height:17px;color:var(--accent);flex:none}
+.panel{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:26px;backdrop-filter:blur(6px)}
+.rate{display:flex;align-items:center;gap:14px}.big{font-size:52px;font-weight:900;letter-spacing:-.03em}
+.st{width:20px;height:20px;color:rgba(255,255,255,.3);fill:none}.st.on{color:#FFC83D;fill:#FFC83D}
+.panel p{margin:6px 0 0;color:rgba(255,255,255,.75);font-size:14px}
+.facts{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.facts li{display:flex;gap:11px;align-items:flex-start;font-size:15px}.facts svg{width:20px;height:20px;color:var(--accent);flex:none;margin-top:2px}
+section{padding:78px 0}.kicker{color:var(--accent);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px}
+h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.03em;line-height:1.1;margin:0 0 12px;font-weight:900}
+.sub{color:var(--muted);max-width:640px;margin:0 0 34px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:box-shadow .2s,transform .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(15,23,42,.35)}
+.card .ic{width:42px;height:42px;padding:9px;border-radius:12px;background:color-mix(in srgb,var(--brand2) 10%,#fff);color:var(--brand2)}
+.card h3{margin:16px 0 6px;font-size:18px;letter-spacing:-.01em}.card p{margin:0;color:var(--muted);font-size:15px}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 34px}
+.why-item{display:flex;gap:16px}.why-item .ic{width:46px;height:46px;flex:none;padding:11px;border-radius:14px;background:var(--brand);color:#fff}
+.why-item h3{margin:2px 0 4px;font-size:18px}.why-item p{margin:0;color:var(--muted)}
+.reviews{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:stretch}
+.rv-sum{background:linear-gradient(160deg,var(--brand),var(--brand2));color:#fff;border-radius:24px;padding:30px}
+.rv-sum .big{font-size:64px}.rv-sum p{color:rgba(255,255,255,.8)}
+.rv-list{display:grid;gap:14px}
+.ph{background:#fff;border:1px dashed #c9cfdc;border-radius:16px;padding:18px}
+.ph .row{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.ph .av{width:36px;height:36px;border-radius:50%;background:#e9edf5}.ph .ln{height:10px;border-radius:6px;background:#e9edf5}
+.ph .tag{margin-left:auto;font-size:12px;font-weight:700;color:var(--muted)}
+.areas{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+.areas li{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:11px 18px;font-weight:600}
+.est{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:38px}
+form{display:grid;gap:12px}label{font-size:13px;font-weight:700;color:var(--muted)}
+input,select,textarea{width:100%;font:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fbfcfe}
+input:focus,select,textarea:focus{outline:none;border-color:var(--brand2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btn-primary{background:var(--brand);color:#fff;justify-content:center}
+.note{display:none;background:#fff8e6;border:1px solid #f5d27a;color:#6b4e00;border-radius:12px;padding:12px 14px;font-size:14px}
+footer{background:#070b14;color:rgba(255,255,255,.75);padding:48px 0 110px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}footer h4{color:#fff;margin:0 0 10px}
+footer a{color:#fff}.fine{margin-top:32px;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:12px;color:rgba(255,255,255,.55)}
+.mbar{display:none}
+@media (max-width:860px){.hero-grid,.reviews,.est,footer .cols{grid-template-columns:1fr}.why{grid-template-columns:1fr}
+.links{display:none}.demo .long{display:none}.demo .short{display:inline}.demo{font-size:12px}.nav .btn-call span{display:none}.hero{padding:48px 0 56px}section{padding:56px 0}.est{padding:24px}
+.mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+background:rgba(255,255,255,.96);border-top:1px solid var(--line);z-index:40}.mbar .btn{justify-content:center;padding:14px}}
+</style>
+</head>
+<body>
+<div class="demo"><span class="long"><b>Concept preview</b> made for Express Sewer, Drain Cleaning &amp; Repairs Inc. by Kenneth, a Bronx web designer. This is not Express Sewer&#8217;s official website</span><span class="short"><b>Concept preview</b> for Express Sewer. Not the official website.</span></div>
+
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top"><span class="mk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h8v8h10M3 5v6M21 13v6M11 8a3 3 0 0 1 0 0"/></svg></span>Express Sewer &amp; Drain</a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a><a href="#estimate">Free estimate</a></nav>
+  <a class="btn btn-call" href="tel:+17182132865"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>(718) 213-2865</span></a>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap hero-grid">
+  <div>
+    <p class="eyebrow">24/7 drain &amp; sewer service · Bronx &amp; Westchester</p>
+    <h1>Clogged drain or sewer backup? Call Express.</h1>
+    <p class="lead">Main sewer cleaning and repair, hydro-jetting, camera inspections and everyday plumbing repairs for homes and businesses in the Bronx and Westchester.</p>
+    <div class="cta"><a class="btn btn-call" href="tel:+17182132865"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call (718) 213-2865</a>
+    <a class="btn btn-ghost" href="#estimate">Get a free estimate</a></div>
+    <ul class="trust"><li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Open 24/7</li><li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Free estimates</li><li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Warranties offered</li></ul>
+  </div>
+  <aside class="panel">
+    <div class="rate"><span class="big">5.0</span><div><div><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg></div><p>570+ Google reviews</p></div></div>
+    <ul class="facts">
+      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Open 24 hours, 7 days a week</span></li>
+      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>The Bronx &amp; Westchester County</span></li>
+      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>Tap to call: <a href="tel:+17182132865">(718) 213-2865</a></span></li>
+    </ul>
+  </aside>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <p class="kicker">What we do</p><h2>Drains, sewers and plumbing repairs</h2><p class="sub">The right equipment for the job, from a slow sink to a blocked main line.</p>
+  <div class="grid"><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h8v8h10M3 5v6M21 13v6M11 8a3 3 0 0 1 0 0"/></svg><h3>Main sewer cleaning</h3><p>Clear main line blockages and backups.</p></article>
+<article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l7-7M14 4l6 6-4 4-6-6zM6 3l3 3-3 3-3-3z"/></svg><h3>Main sewer repair</h3><p>Repairs for damaged sewer lines.</p></article>
+<article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg><h3>Hydro-jetting</h3><p>Jet machine cleaning for stubborn clogs.</p></article>
+<article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="3.5"/></svg><h3>Camera inspection</h3><p>See what&#x27;s inside the line before any digging.</p></article>
+<article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg><h3>Plumbing repairs</h3><p>Faucets, fixtures, toilets and pipes.</p></article>
+<article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h6v7H7zM5 10h14a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6zM9 16l-1 5h8l-1-5"/></svg><h3>Toilet &amp; faucet installs</h3><p>New toilets and faucets installed.</p></article></div>
+</div></section>
+
+<section class="band" id="why"><div class="wrap">
+  <p class="kicker">Why Express Sewer</p><h2>Why the Bronx calls Express</h2><p class="sub">Hundreds of five-star reviews, and still answering the phone at any hour.</p>
+  <div class="why"><div class="why-item"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><h3>Open 24 hours</h3><p>Backups don&#x27;t wait, so neither do we.</p></div></div>
+<div class="why-item"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><div><h3>We speak several languages</h3><p>Explain the problem in the language you&#x27;re comfortable with.</p></div></div>
+<div class="why-item"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><div><h3>Thumbtack Top Pro</h3><p>555 hires and 400+ reviews on Thumbtack.</p></div></div>
+<div class="why-item"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div><h3>Free estimates &amp; warranties</h3><p>Know your options before the work starts.</p></div></div></div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <p class="kicker">Reviews</p><h2>Neighbors already trust Express Sewer</h2><p class="sub">A perfect 5.0 rating from over 570 customers on Google.</p>
+  <div class="reviews">
+    <div class="rv-sum"><span class="big">5.0</span><div><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg></div><p>570+ Google reviews</p></div>
+    <div class="rv-list">
+      <div class="ph"><div class="row"><span class="av"></span><span class="ln" style="width:38%"></span><span class="tag">Google review</span></div><div class="ln" style="width:92%;margin-bottom:8px"></div><div class="ln" style="width:70%"></div></div>
+      <div class="ph"><div class="row"><span class="av"></span><span class="ln" style="width:30%"></span><span class="tag">Google review</span></div><div class="ln" style="width:85%;margin-bottom:8px"></div><div class="ln" style="width:60%"></div></div>
+      <p style="margin:2px 4px;color:var(--muted);font-size:14px">On the live site, your newest Google reviews show here automatically.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="areas"><div class="wrap">
+  <p class="kicker">Service area</p><h2>The Bronx and Westchester</h2><p class="sub">Local crews on call around the clock.</p>
+  <ul class="areas"><li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>The Bronx</li><li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Westchester County</li></ul>
+</div></section>
+
+<section id="estimate"><div class="wrap">
+  <div class="est">
+    <div><p class="kicker">Free estimate</p><h2>Tell us what&#8217;s going on</h2>
+      <p class="sub" style="margin-bottom:18px">Send a few details and we&#8217;ll get back to you. In a hurry? Call now.</p>
+      <a class="btn btn-call" href="tel:+17182132865"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call (718) 213-2865</a></div>
+    <form onsubmit="event.preventDefault();document.getElementById('n').style.display='block'">
+      <div class="two"><div><label>Name</label><input required placeholder="Your name"></div>
+      <div><label>Phone</label><input required placeholder="(555) 555-5555"></div></div>
+      <div class="two"><div><label>ZIP code</label><input placeholder="10461"></div>
+      <div><label>What do you need?</label><select><option>Main sewer cleaning</option><option>Main sewer repair</option><option>Hydro-jetting</option><option>Camera inspection</option><option>Plumbing repairs</option><option>Toilet &amp; faucet installs</option><option>Something else</option></select></div></div>
+      <div><label>Details</label><textarea rows="3" placeholder="Describe the problem"></textarea></div>
+      <button class="btn btn-primary" type="submit">Request my free estimate</button>
+      <div class="note" id="n">This is a concept preview, so nothing was sent. On the live site, requests like this go straight to Express Sewer&#8217;s phone and email.</div>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><h4>Express Sewer, Drain Cleaning &amp; Repairs Inc.</h4><p>Drain cleaning, sewer service and plumbing repairs for the Bronx and Westchester. Open 24/7.</p></div>
+    <div><h4>Contact</h4><p><a href="tel:+17182132865">(718) 213-2865</a><br><br>Based in the Bronx</p></div>
+    <div><h4>Hours</h4><p>Open 24 hours, 7 days a week</p></div>
+  </div>
+  <div class="fine">Concept preview made for Express Sewer, Drain Cleaning &amp; Repairs Inc. by Kenneth, a Bronx web designer. Not affiliated with or endorsed by Express Sewer. Rating shown as published on Google; review text is not reproduced here.</div>
+</div></footer>
+
+<div class="mbar"><a class="btn btn-call" href="tel:+17182132865"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call now</a><a class="btn btn-primary" href="#estimate">Free estimate</a></div>
+</body>
+</html>
