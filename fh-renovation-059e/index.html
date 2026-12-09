@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Concept preview for FH Renovation (not the official website)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#231C17;--brand2:#4A3426;--accent:#E8812A;--ink:#0f172a;--muted:#5b6478;
+--bg:#f6f7fb;--card:#fff;--line:#e5e8ef;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);
+-webkit-font-smoothing:antialiased;line-height:1.55}
+a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 14px;position:relative;z-index:30}
+.demo b{color:var(--accent)}.demo a{color:#fff}.demo .short{display:none}
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:18px;height:66px}
+.logo{font-weight:900;font-size:20px;letter-spacing:-.02em;text-decoration:none;color:var(--brand);display:flex;align-items:center;gap:9px}
+.logo .mk{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand2));display:grid;place-items:center;color:#fff}
+.logo .mk svg{width:19px;height:19px}
+.links{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:14px;color:var(--muted)}
+.links a{text-decoration:none}.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;border-radius:999px;padding:13px 22px;text-decoration:none;
+font-size:15px;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px)}.btn svg{width:18px;height:18px}
+.btn-call{background:var(--accent);color:#fff;box-shadow:0 8px 22px -8px var(--accent)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.hero{background:radial-gradient(1200px 500px at 80% -10%,var(--brand2),transparent 60%),linear-gradient(160deg,var(--brand),#070b14);
+color:#fff;padding:72px 0 84px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+background:rgba(255,255,255,.08);padding:7px 12px;border-radius:999px;margin:0 0 18px}
+h1{font-size:clamp(34px,5.2vw,58px);line-height:1.04;letter-spacing:-.035em;margin:0 0 18px;font-weight:900}
+.lead{font-size:18px;color:rgba(255,255,255,.82);max-width:600px;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{list-style:none;padding:0;margin:30px 0 0;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px;color:rgba(255,255,255,.85)}
+.trust li{display:flex;align-items:center;gap:8px}.ti{width:17px;height:17px;color:var(--accent);flex:none}
+.panel{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:26px;backdrop-filter:blur(6px)}
+.rate{display:flex;align-items:center;gap:14px}.big{font-size:52px;font-weight:900;letter-spacing:-.03em}
+.st{width:20px;height:20px;color:rgba(255,255,255,.3);fill:none}.st.on{color:#FFC83D;fill:#FFC83D}
+.panel p{margin:6px 0 0;color:rgba(255,255,255,.75);font-size:14px}
+.facts{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.facts li{display:flex;gap:11px;align-items:flex-start;font-size:15px}.facts svg{width:20px;height:20px;color:var(--accent);flex:none;margin-top:2px}
+section{padding:78px 0}.kicker{color:var(--accent);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px}
+h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.03em;line-height:1.1;margin:0 0 12px;font-weight:900}
+.sub{color:var(--muted);max-width:640px;margin:0 0 34px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:box-shadow .2s,transform .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(15,23,42,.35)}
+.card .ic{width:42px;height:42px;padding:9px;border-radius:12px;background:color-mix(in srgb,var(--brand2) 10%,#fff);color:var(--brand2)}
+.card h3{margin:16px 0 6px;font-size:18px;letter-spacing:-.01em}.card p{margin:0;color:var(--muted);font-size:15px}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 34px}
+.why-item{display:flex;gap:16px}.why-item .ic{width:46px;height:46px;flex:none;padding:11px;border-radius:14px;background:var(--brand);color:#fff}
+.why-item h3{margin:2px 0 4px;font-size:18px}.why-item p{margin:0;color:var(--muted)}
+.reviews{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:stretch}
+.rv-sum{background:linear-gradient(160deg,var(--brand),var(--brand2));color:#fff;border-radius:24px;padding:30px}
+.rv-sum .big{font-size:64px}.rv-sum p{color:rgba(255,255,255,.8)}
+.rv-list{display:grid;gap:14px}
+.ph{background:#fff;border:1px dashed #c9cfdc;border-radius:16px;padding:18px}
+.ph .row{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.ph .av{width:36px;height:36px;border-radius:50%;background:#e9edf5}.ph .ln{height:10px;border-radius:6px;background:#e9edf5}
+.ph .tag{margin-left:auto;font-size:12px;font-weight:700;color:var(--muted)}
+.areas{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+.areas li{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:11px 18px;font-weight:600}
+.est{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:38px}
+form{display:grid;gap:12px}label{font-size:13px;font-weight:700;color:var(--muted)}
+input,select,textarea{width:100%;font:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fbfcfe}
+input:focus,select,textarea:focus{outline:none;border-color:var(--brand2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btn-primary{background:var(--brand);color:#fff;justify-content:center}
+.note{display:none;background:#fff8e6;border:1px solid #f5d27a;color:#6b4e00;border-radius:12px;padding:12px 14px;font-size:14px}
+footer{background:#070b14;color:rgba(255,255,255,.75);padding:48px 0 110px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}footer h4{color:#fff;margin:0 0 10px}
+footer a{color:#fff}.fine{margin-top:32px;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:12px;color:rgba(255,255,255,.55)}
+.mbar{display:none}
+@media (max-width:860px){.hero-grid,.reviews,.est,footer .cols{grid-template-columns:1fr}.why{grid-template-columns:1fr}
+.links{display:none}.demo .long{display:none}.demo .short{display:inline}.demo{font-size:12px}.nav .btn-call span{display:none}.hero{padding:48px 0 56px}section{padding:56px 0}.est{padding:24px}
+.mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+background:rgba(255,255,255,.96);border-top:1px solid var(--line);z-index:40}.mbar .btn{justify-content:center;padding:14px}}
+</style>
+</head>
+<body>
+<div class="demo"><span class="long"><b>Concept preview</b> made for FH Renovation by Kenneth, a Bronx web designer. This is not FH Renovation&#8217;s official website</span><span class="short"><b>Concept preview</b> for FH Renovation. Not the official website.</span></div>
+
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top"><span class="mk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l10-8 10 8M5 10v10h14V10M9 20v-5h6v5"/></svg></span>FH Renovation</a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a><a href="#estimate">Free estimate</a></nav>
+  <a class="btn btn-call" href="tel:+13474036173"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>(347) 403-6173</span></a>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap hero-grid">
+  <div>
+    <p class="eyebrow">Roofing · Chimneys · Skylights · Gutters</p>
+    <h1>Roofs, chimneys and skylights done right in the Bronx &amp; Westchester.</h1>
+    <p class="lead">A family-owned Bronx company with over 25 years of experience. Roofing, chimney, skylight, gutter, masonry and deck work for homes and businesses.</p>
+    <div class="cta"><a class="btn btn-call" href="tel:+13474036173"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call (347) 403-6173</a>
+    <a class="btn btn-ghost" href="#estimate">Get a free estimate</a></div>
+    <ul class="trust"><li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>25+ years of experience</li><li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Family-owned</li><li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Free estimates</li></ul>
+  </div>
+  <aside class="panel">
+    <div class="rate"><span class="big">5.0</span><div><div><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg></div><p>200+ Google reviews</p></div></div>
+    <ul class="facts">
+      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Open 24 hours · free estimates</span></li>
+      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>The Bronx, Westchester, Queens &amp; Brooklyn</span></li>
+      <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>Tap to call: <a href="tel:+13474036173">(347) 403-6173</a></span></li>
+    </ul>
+  </aside>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <p class="kicker">What we do</p><h2>Exterior work, start to finish</h2><p class="sub">Everything on the outside of your home, from the roof down to the deck.</p>
+  <div class="grid"><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l10-8 10 8M5 10v10h14V10M9 20v-5h6v5"/></svg><h3>Roofing</h3><p>Roof repairs, replacements and leak fixes.</p></article>
+<article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V11l7-6 7 6v10M15 7V3h3v7"/></svg><h3>Chimneys</h3><p>Chimney repair and rebuilding.</p></article>
+<article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 12h16M12 4v16"/></svg><h3>Skylights</h3><p>Skylight installation and leak repair.</p></article>
+<article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18l-2 4H5zM17 10v8a2 2 0 0 1-2 2h-1"/></svg><h3>Gutters</h3><p>Gutter installation, repair and cleaning.</p></article>
+<article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM3 10h18M3 15h18M9 5v5M15 10v5M9 15v4"/></svg><h3>Masonry</h3><p>Brick, pointing and stone work.</p></article>
+<article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18M5 10v10M19 10v10M3 14h18M3 18h18M8 4l4 6 4-6"/></svg><h3>Decks</h3><p>Decks designed and built for your yard.</p></article></div>
+</div></section>
+
+<section class="band" id="why"><div class="wrap">
+  <p class="kicker">Why FH Renovation</p><h2>A Bronx family business since the &#x27;90s</h2><p class="sub">Over 25 years on Bronx and Westchester homes.</p>
+  <div class="why"><div class="why-item"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg><div><h3>25+ years of experience</h3><p>Serving the Bronx and Westchester for over 25 years.</p></div></div>
+<div class="why-item"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 4a3 3 0 0 1 0 6M18 14a5 5 0 0 1 3 6"/></svg><div><h3>Family-owned</h3><p>A local family business based on Hering Ave.</p></div></div>
+<div class="why-item"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v3H8zM6 5H5v16h14V5h-1M9 12l2 2 4-4"/></svg><div><h3>Free estimates</h3><p>Request your free estimate online or by phone.</p></div></div>
+<div class="why-item"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><h3>Local crews</h3><p>The Bronx, Westchester, Queens and Brooklyn.</p></div></div></div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <p class="kicker">Reviews</p><h2>Neighbors already trust FH Renovation</h2><p class="sub">A perfect 5.0 rating from over 200 customers on Google.</p>
+  <div class="reviews">
+    <div class="rv-sum"><span class="big">5.0</span><div><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg><svg class="st on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.5 6.5 20.4l1-6.3L3 9.7l6.2-.9z"/></svg></div><p>200+ Google reviews</p></div>
+    <div class="rv-list">
+      <div class="ph"><div class="row"><span class="av"></span><span class="ln" style="width:38%"></span><span class="tag">Google review</span></div><div class="ln" style="width:92%;margin-bottom:8px"></div><div class="ln" style="width:70%"></div></div>
+      <div class="ph"><div class="row"><span class="av"></span><span class="ln" style="width:30%"></span><span class="tag">Google review</span></div><div class="ln" style="width:85%;margin-bottom:8px"></div><div class="ln" style="width:60%"></div></div>
+      <p style="margin:2px 4px;color:var(--muted);font-size:14px">On the live site, your newest Google reviews and project photos show here.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="areas"><div class="wrap">
+  <p class="kicker">Service area</p><h2>The Bronx, Westchester, Queens &amp; Brooklyn</h2><p class="sub">Based in the Bronx, working across the area.</p>
+  <ul class="areas"><li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>The Bronx</li><li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Westchester County</li><li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Queens</li><li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Brooklyn</li></ul>
+</div></section>
+
+<section id="estimate"><div class="wrap">
+  <div class="est">
+    <div><p class="kicker">Free estimate</p><h2>Tell us what&#8217;s going on</h2>
+      <p class="sub" style="margin-bottom:18px">Send a few details and we&#8217;ll get back to you. In a hurry? Call now.</p>
+      <a class="btn btn-call" href="tel:+13474036173"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call (347) 403-6173</a></div>
+    <form onsubmit="event.preventDefault();document.getElementById('n').style.display='block'">
+      <div class="two"><div><label>Name</label><input required placeholder="Your name"></div>
+      <div><label>Phone</label><input required placeholder="(555) 555-5555"></div></div>
+      <div class="two"><div><label>ZIP code</label><input placeholder="10461"></div>
+      <div><label>What do you need?</label><select><option>Roofing</option><option>Chimneys</option><option>Skylights</option><option>Gutters</option><option>Masonry</option><option>Decks</option><option>Something else</option></select></div></div>
+      <div><label>Details</label><textarea rows="3" placeholder="Describe the problem"></textarea></div>
+      <button class="btn btn-primary" type="submit">Request my free estimate</button>
+      <div class="note" id="n">This is a concept preview, so nothing was sent. On the live site, requests like this go straight to FH Renovation&#8217;s phone and email.</div>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><h4>FH Renovation</h4><p>Family-owned roofing and exterior renovation in the Bronx and Westchester for over 25 years.</p></div>
+    <div><h4>Contact</h4><p><a href="tel:+13474036173">(347) 403-6173</a><br><br>2077 Hering Ave, Bronx, NY 10461</p></div>
+    <div><h4>Hours</h4><p>Open 24 hours · free estimates</p></div>
+  </div>
+  <div class="fine">Concept preview made for FH Renovation by Kenneth, a Bronx web designer. Not affiliated with or endorsed by FH Renovation. Rating shown as published on Google; review text is not reproduced here.</div>
+</div></footer>
+
+<div class="mbar"><a class="btn btn-call" href="tel:+13474036173"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call now</a><a class="btn btn-primary" href="#estimate">Free estimate</a></div>
+</body>
+</html>
